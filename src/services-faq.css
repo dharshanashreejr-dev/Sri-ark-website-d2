@@ -1,0 +1,20 @@
+@property --x1{syntax:'<percentage>';inherits:false;initial-value:5%}
+@property --x2{syntax:'<percentage>';inherits:false;initial-value:95%}
+@property --x3{syntax:'<percentage>';inherits:false;initial-value:50%}
+.sq-list{background:#fff;color:#171717;padding:40px 16px}
+section.sq{display:grid;grid-template-columns:1.6fr 1fr;gap:30px;padding:24px 0!important;scroll-margin-top:90px}
+.sq-cta{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;min-height:440px;padding:60px 24px;border-radius:24px;color:#fff;text-shadow:0 2px 14px #0006}
+.sq-cta:before{content:"";position:absolute;inset:0;z-index:-1;filter:hue-rotate(var(--hue)) saturate(.9) brightness(.92);background-color:#ff8e53;background-image:radial-gradient(circle at var(--x1) 10%,#fff1aa,transparent 55%),radial-gradient(circle at var(--x2) 10%,#ff4b2b,transparent 60%),radial-gradient(circle at 10% var(--x2),#8aff8a,transparent 55%),radial-gradient(circle at 90% var(--x2),#ffd000,transparent 55%),radial-gradient(circle at var(--x3) 50%,#ff1493,transparent 65%);animation:sq1 6s ease-in-out infinite,sq2 7s ease-in-out infinite,sq3 5s ease-in-out infinite}
+@keyframes sq1{50%{--x1:45%}}
+@keyframes sq2{50%{--x2:55%}}
+@keyframes sq3{50%{--x3:30%}}
+.sq-cta h2{margin:0 0 16px;font-size:clamp(34px,4vw,60px);font-weight:400;line-height:1.1}
+.sq-cta p{max-width:520px;margin:0 0 30px;font-size:18px}
+.sq-cta a{padding:15px 32px;border-radius:12px;background:#171717;color:#fff;font-weight:600;text-shadow:none;box-shadow:0 10px 20px #0004}
+.sq-faq{display:flex;flex-direction:column;justify-content:center;gap:12px}
+.sq-item{border:1px solid #ececec;border-radius:10px;box-shadow:0 2px 8px #0000000a}
+.sq-item button{display:flex;justify-content:space-between;gap:12px;width:100%;padding:18px 20px;background:none;border:0;color:inherit;font:500 17px inherit;text-align:left;cursor:pointer}
+.sq-item.on span{transform:rotate(180deg)}
+.sq-item ul{margin:0;padding:0 20px 18px 38px;list-style:disc;color:#555;line-height:1.7}
+@media(max-width:900px){section.sq{grid-template-columns:1fr;gap:16px}.sq-cta{min-height:320px}}
+@media(prefers-reduced-motion:reduce){.sq-cta:before{animation:none}}

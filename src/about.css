@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Newsreader:ital,wght@0,400;1,400&family=IBM+Plex+Mono&display=swap');
+.ab-load{position:fixed;inset:0;z-index:100;display:grid;place-content:center;gap:14px;background:#06171c;font:600 34px var(--font-display);animation:abOut .3s .8s forwards}
+.ab-load i{height:3px;width:180px;background:#d08c55;transform-origin:left;animation:abBar .9s ease-out both}
+.ab p{color:#f4efe6b3;max-width:56ch;margin-top:14px}
+.ab-marquee{overflow:hidden;border-block:1px solid #d08c5540;padding:18px 0;font:600 26px var(--font-display);color:#d08c55}
+.ab-marquee div{display:flex;width:max-content;animation:abRun 30s linear infinite}.ab-marquee span{padding:0 36px;white-space:nowrap}
+.ab-sec{max-width:1100px;margin:auto;padding:80px 20px 0}.ab h2{font-size:clamp(30px,5vw,52px);font-weight:700}.ab h3{font-size:26px;font-weight:700}
+.ab-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px}.ab-stats div{display:grid}.ab-stats b{font:700 64px var(--font-display);color:#f1c796}
+.ab-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:32px 0 24px}.ab-tabs button{border:1px solid #6cc7b655;border-radius:99px;padding:10px 18px;cursor:pointer;transition:.3s}.ab-tabs button[aria-pressed=true]{background:#f1c796;color:#06171c}
+.ab-swap{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:32px;align-items:center;animation:abSwap .6s both}
+.ab-swap img{width:100%;border-radius:20px}.ab-swap li{padding:12px 0;border-bottom:1px solid #d08c5533;animation:abUp .5s both}
+.ab-acc{display:flex;gap:14px;margin-top:32px}.ab-acc button{flex:1;min-height:300px;text-align:left;padding:26px;border-radius:20px;border:1px solid #d08c5540;background:#0d2a31;cursor:pointer;transition:flex .6s,background .6s}
+.ab-acc span{display:block;margin-top:20px;opacity:0;transform:translateY(16px);transition:.5s}.ab-acc [aria-expanded=true]{flex:2.2;background:#173e47}.ab-acc [aria-expanded=true] span{opacity:1;transform:none}
+.ab-flow{margin-top:32px;border-left:2px solid #d08c55}.ab-flow li{padding:0 0 36px 28px;position:relative}.ab-flow li::before{content:"";position:absolute;left:-8px;top:8px;width:14px;height:14px;border-radius:50%;background:#f1c796;box-shadow:0 0 16px #f1c796}.ab-flow b{color:#6cc7b6;display:block;margin-top:8px}
+.ab-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}.ab-two article{border:1px solid #d08c5555;border-radius:20px;padding:28px}
+.ab-end{text-align:center;padding-bottom:90px}.ab-end p{margin:14px auto 28px}
+@media(max-width:700px){.ab-acc{flex-direction:column}.ab-acc button{min-height:0}}
+@keyframes abBar{from{transform:scaleX(0)}}@keyframes abOut{to{opacity:0;visibility:hidden}}@keyframes abUp{from{opacity:0;transform:translateY(24px)}}
+@keyframes abSwap{from{opacity:0;clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}@keyframes abFlow{to{stroke-dashoffset:-38}}@keyframes abRun{to{transform:translateX(-50%)}}
+
+.ab h1,.ab h2{font-family:Newsreader,serif;font-weight:400}
+.ab-progress{position:fixed;left:0;top:0;height:3px;width:100%;background:#FF5A1F;transform-origin:left;z-index:60;animation:abBar linear;animation-timeline:scroll()}
+.bl,.md-pin{background:#EEF0F2;color:#0F1115;font-family:Inter,sans-serif}.bl{position:relative;overflow:hidden;padding:110px 0 30px}
+.bl-head{display:grid;grid-template-columns:1fr minmax(0,34vw);gap:4vw;padding:0 8.9vw}.bl-head small{font:12px 'IBM Plex Mono',monospace}
+.ab .bl h1{font-size:clamp(34px,4vw,68px);line-height:1.05;margin-top:10px}.ab .bl h1 em{color:inherit;font-style:italic;animation:none}.ab .bl p{color:#2A2E35}
+.bl-cta{display:inline-block;margin-top:18px;background:#FF5A1F;color:#fff;border-radius:99px;padding:12px 22px;font-size:13px}
+.bl-badge{position:relative;z-index:4;display:grid;justify-items:center;gap:8px;margin-top:28px}.bl-badge small{color:#6b7079}.bl-badge div{display:flex;border-radius:99px;overflow:hidden;font:13px/28px 'IBM Plex Mono',monospace;box-shadow:0 0 18px #ff5a1f59}
+.bl-n{background:#FF5A1F;color:#fff;padding:0 12px;min-width:6ch;text-align:right}.bl-q{background:#FFE1D3;color:#b8370a;padding:0 12px}
+.bl-belt{--cw:46vw;--ch:max(320px,48vh);position:relative;height:calc(var(--ch) + 140px);margin-top:-40px;cursor:grab;touch-action:pan-y}.bl-belt canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.bl-card,.bl-code{position:absolute;top:70px;left:0;width:var(--cw);height:var(--ch);user-select:none}
+.bl-card{border-radius:20px;background:#0d2a31 center/cover;color:#fff;display:flex;flex-direction:column;justify-content:end;padding:28px}.ab .bl-card p{color:#fff;margin-top:6px}
+.bl-code{container-type:inline-size;overflow:hidden;color:#62676f;font:2.3cqw/1.6 'IBM Plex Mono',monospace;white-space:pre-wrap;padding:8px}
+.bl-scan{position:absolute;left:calc(50% - 2px);bottom:30px;height:calc(max(320px,48vh) + 90px);width:4px;border-radius:4px;background:#FF5A1F;box-shadow:0 0 10px 2px #ff5a1fd9,0 0 34px 10px #ff5a1f61;pointer-events:none}
+.md{height:400vh}.md-pin{position:sticky;top:0;height:100vh;display:grid;grid-template-columns:1.3fr 1fr;overflow:hidden}.md-gl{min-height:0;min-width:0}.md-gl canvas{display:block}
+.md-text{align-self:center;padding:24px 6vw 24px 0}.md-text article{border-left:3px solid #D5D9DE;padding:10px 18px;margin-top:14px;opacity:.45;transition:.4s}.md-text article.on{opacity:1;border-color:#FF5A1F;transform:translateX(10px)}.ab .md-text p{color:#2A2E35;margin-top:4px;font-size:14px}.md-text small{color:#b8370a}
+.ab-bento{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}.ab-bento h2{grid-column:1/-1}.ab-bento>div{grid-column:span 2}.ab-bento>div:nth-of-type(-n+2){grid-column:span 3}.ab-bento article{height:100%;padding:26px;border-radius:20px;background:#0d2a31;border:1px solid #d08c5540}
+@media(max-width:767px){.bl-head{grid-template-columns:1fr;padding:0 20px}.bl-belt{--cw:84vw}.md-pin{grid-template-columns:1fr;grid-template-rows:36vh 1fr}.md-text{padding:0 20px;align-self:start}.md-text h2{font-size:24px}.md-text article{margin-top:6px;padding:4px 12px}.md-text article:not(.on) p,.md-text article:not(.on) small{display:none}.ab-bento>div{grid-column:1/-1!important}}

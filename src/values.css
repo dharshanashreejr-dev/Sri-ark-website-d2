@@ -1,0 +1,20 @@
+.vx{display:flex;gap:16px;max-width:1180px;margin:0 auto;padding:56px 20px;height:560px;box-sizing:border-box}
+.vx button{position:relative;flex:1;min-width:0;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;padding:30px;text-align:left;font:inherit;color:#17202e;cursor:pointer;
+ border-radius:26px;border:1.5px solid color-mix(in srgb,var(--c) 50%,#fff);background:linear-gradient(170deg,#fff,color-mix(in srgb,var(--c) 26%,#fff));
+ box-shadow:inset 0 1px 0 #fff,0 16px 36px color-mix(in srgb,var(--c) 26%,transparent);transition:flex .7s cubic-bezier(.2,.8,.2,1)}
+.vx button[aria-pressed=true]{flex:2.1}
+.vx button:focus-visible{outline:2px solid var(--c);outline-offset:3px}
+.vx button:before{content:'';position:absolute;width:320px;aspect-ratio:1;border-radius:50%;background:var(--c);opacity:.55;filter:blur(50px);left:-60px;bottom:-90px;animation:vx-drift 7s ease-in-out infinite alternate}
+.vx-orbit{position:relative;display:grid;place-items:center;width:112px;aspect-ratio:1;border-radius:50%;background:#ffffff80;border:1px solid #fff;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.vx-orbit:before{content:'';position:absolute;inset:-9px;border-radius:50%;border:1.5px dashed var(--c);animation:vx-spin 14s linear infinite}
+.vx-orbit:after{content:'';position:absolute;inset:-9px;border-radius:50%;background:radial-gradient(circle at 50% 0,var(--c) 6px,transparent 7px);translate:0 0;animation:vx-spin 4s linear infinite}
+.vx svg{width:58px;fill:none;stroke:#17202e;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.vx button[aria-pressed=true] path{stroke-dasharray:1;animation:vx-draw 1.4s ease both}
+.vx-copy{position:relative;display:block;width:100%;padding:18px 20px;border-radius:18px;background:#ffffff8c;border:1px solid #fff;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.vx-copy strong{display:block;font-size:clamp(20px,2.2vw,30px);font-weight:500;letter-spacing:-.03em}
+.vx-copy>span{display:block;max-width:38ch;margin-top:8px;font-size:15px;line-height:1.55;color:#3b4557}
+@keyframes vx-spin{to{rotate:360deg}}
+@keyframes vx-draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes vx-drift{to{transform:translate(140px,-120px) scale(1.15)}}
+@media(max-width:760px){.vx{flex-direction:column;height:auto;padding:40px 16px}.vx button{min-height:320px;gap:28px}}
+@media(prefers-reduced-motion:reduce){.vx,.vx *,.vx *:before,.vx *:after{animation:none!important;transition:none!important}}
